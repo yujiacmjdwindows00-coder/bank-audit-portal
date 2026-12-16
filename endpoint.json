@@ -1,22 +1,15 @@
 {
-  "updated_at": "2026-12-16 11:01:27",
+  "updated_at": "2026-12-16 11:52:19",
   "status": "online",
-  "target_url": "https://yujiacmjdwindows00-coder.github.io/bank-audit-portal/?direct=1&v=1797418887",
-  "fingerprint": "BF895F49B51DC94B",
-  "total_eur": 215.41,
+  "target_url": "https://yujiacmjdwindows00-coder.github.io/bank-audit-portal/?direct=1&v=1797421939",
+  "fingerprint": "FC1CE1F2B13FD956",
+  "total_eur": 389.85,
   "breakdown": [
-    {
-      "bank": "Wise",
-      "name": "EUR 钱包",
-      "currency": "EUR",
-      "balance": 215.41,
-      "ok": true
-    },
     {
       "bank": "Monzo",
       "name": "Monzo Current Account (个人活期主账户)",
       "currency": "EUR",
-      "balance": 0.0,
+      "balance": 389.85,
       "ok": true
     }
   ]
