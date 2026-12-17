@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-17 05:06:40",
+  "updated_at": "2026-12-17 09:52:59",
   "status": "online",
-  "target_url": "https://yujiacmjdwindows00-coder.github.io/bank-audit-portal/?direct=1&v=1797484000",
-  "fingerprint": "F0F0CE023FE6B742",
-  "total_eur": 215.41,
+  "target_url": "https://yujiacmjdwindows00-coder.github.io/bank-audit-portal/?direct=1&v=1797501179",
+  "fingerprint": "783B4A8611EE172D",
+  "total_eur": 499.2,
   "breakdown": [
     {
       "bank": "Wise",
       "name": "EUR 钱包",
       "currency": "EUR",
-      "balance": 215.41,
+      "balance": 499.2,
       "ok": true
     },
     {
