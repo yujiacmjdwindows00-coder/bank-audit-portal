@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-28 11:03:25",
+  "updated_at": "2026-12-28 12:02:06",
   "status": "online",
-  "target_url": "https://yujiacmjdwindows00-coder.github.io/bank-audit-portal/?direct=1&v=1798455805",
-  "fingerprint": "89D6EB5BE7B8685F",
-  "total_eur": 0.0,
+  "target_url": "https://yujiacmjdwindows00-coder.github.io/bank-audit-portal/?direct=1&v=1798459326",
+  "fingerprint": "2D294B9972F07820",
+  "total_eur": 389.85,
   "breakdown": [
     {
       "bank": "Monzo",
       "name": "Monzo Current Account (个人活期主账户)",
       "currency": "EUR",
-      "balance": 0.0,
+      "balance": 389.85,
       "ok": true
     }
   ]
